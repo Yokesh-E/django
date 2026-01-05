@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            padding: 10px;
+            margin: 10px;
+            margin-left: 0px;
+        }
+        label{
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body><center>
+    <form action="" method="post">
+        {% comment %} {{addsch}}
+        
+         {% endcomment %}
+         {% csrf_token %}
+        <label>schedule name</label><br>
+        <input type="text" name="s_name"><br>
+        <label>schedule date</label><br>
+        <input type="date" name="s_date"><br>
+        <label>schedule time</label><br>
+        <input type="time" name="s_time"><br>
+        <input type="submit">
+    </form></center>
+</body>
+</html>

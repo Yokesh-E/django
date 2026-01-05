@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        tr,th,td{
+            border: 1px solid red;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>all products here</h1>
+    <table>
+        <tr>
+            <th>product code</th>
+            <th>product name</th>
+            <th>product price</th>
+            <th>product quantity</th>
+            <th>product brand</th>
+            <th>GST</th> 
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+        {% for val in alldetails %}
+        <tr>
+            <td>{{val.product_code}}</td>
+            <td>{{val.product_name}}</td>
+            <td>{{val.product_price}}</td>
+            <td>{{val.product_quantity}}</td>
+            <td>{{val.product_brand}}</td>
+            <td>{{val.gst}}</td>
+            <td><button><a href="{% url "update_record" val.id %}">update</a></button></td>
+            <td><button><a href=" {% url "delete_record" val.id %}">delete</a></button></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+{% endblock %}

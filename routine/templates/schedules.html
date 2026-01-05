@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        tr,th,td{
+            border:1px solid black;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body><center>
+    <table>
+        <tr>
+            <th>schedule name</th>
+            <th>schedule date</th>
+            <th>schedule time</th>
+            <th colspan="2">modify</th>
+        </tr>
+        {% for i in dis_s %}
+        <tr>
+            <td>{{i.schedule_name}}</td>
+            <td>{{i.schedule_date}}</td>
+            <td>{{i.schedule_time}}</td>
+             <td><button><a href="{% url 'update_record' i.id %}">update</a></button></td>
+             <td><button><a href="{% url 'delete_record' i.id %}">delete</a></button></td>
+        </tr>
+        {% endfor %}
+    </table></center>
+</body>
+</html>

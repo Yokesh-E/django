@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>sign up page</h1>
+    <form action="" method="post">
+        {% csrf_token %}
+    
+    <label>username</label>
+    <p>{{message}}</p>
+    <input type="text" name="username">
+    <label>password</label>
+    <input type="password" name="password">
+    <label>email</label>
+    <input type="email" name="email">
+    <label>first_name</label>
+    <input type="text" name="f_name">
+    <label>last name</label>
+    <input type="text" name="l_name">
+    <label>mobile no</label>
+    <input type="number" name="m_no">
+    <label>date of birth</label>
+    <input type="date" name="dob">
+    <input type="submit">
+    </form>
+
+</body>
+</html>
